@@ -17,8 +17,8 @@ Effective STL
 |24|重点|当效率至关重要时，在 **map::operator[]** 与 **map::insert** 之间做出选择
 |26|重点|**iterator**优先于**const_iterator**、**reverse_iterator**及**const_reverse_iterator**
 |**29**|难点|对于逐个字符的输入请考虑使用 **istreambuf_iterator**（空白符）
-|30|重点|确保目标区间足够大|提到**transform**
-|31|重点|了解各种与排序有关的选择|涉及到**多个算法**
+|30|重点|确保目标区间足够大（提到**transform**）
+|31|重点|了解各种与排序有关的选择（partition、nth_element...）
 |32|重点|若确实需要删除元素，请在 **remove** 这类算法之后调用 **erase**
 |33|重点|对包含指针的容器使用 **remove** 这一类算法时要特别小心
 |**35**|难点|**mismatch**或**lexicographical_compare**实现简单忽略大小写的字符串比较
