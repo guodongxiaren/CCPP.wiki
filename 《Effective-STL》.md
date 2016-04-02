@@ -15,15 +15,15 @@ Effective STL
 |22|重点|切勿直接修改 **set** 或 **multiset** 中的键
 |23|重点|考虑使用 **vector** 替代关联容器
 |24|重点|当效率至关重要时，在 **map::operator[]** 与 **map::insert** 之间做出选择
-|26|重点|iterator优先于const_iterator、reverse_iterator及const_reverse_iterator
+|26|重点|**iterator**优先于**const_iterator**、**reverse_iterator**及**const_reverse_iterator**
 |**29**|难点|对于逐个字符的输入请考虑使用 **istreambuf_iterator**（空白符）
 |30|重点|确保目标区间足够大|提到**transform**
 |31|重点|了解各种与排序有关的选择|涉及到**多个算法**
 |32|重点|若确实需要删除元素，请在 **remove** 这类算法之后调用 **erase**
 |33|重点|对包含指针的容器使用remove这一类算法时要特别小心
-|**35**|难点|通过**mismatch**或**lexicographical_compare**实现简单的忽略大小写的字符串比较
+|**35**|难点|通过**mismatch**或**lexicographical_compare**实现简单忽略大小写的字符串比较
 |36|重点|理解 **copy_if** 算法的正确实现（C++11 已引入）
-|37|重点|使用 **accumulate** 或者** for_each** 进行区间统计
+|37|重点|使用 **accumulate** 或者 **for_each** 进行区间统计
 |38|重点|遵循按值传递的原则来设计函数子类（提到**桥接**和**Pimpl**）
 |**39**|难点|确保判别式是“纯函数”（**remove_copy_if**）
 |**40**|难点|若一个类是函数函数子，则应使它可配接
