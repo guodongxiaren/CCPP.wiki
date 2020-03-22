@@ -1,5 +1,5 @@
 达夫设备
-##原文
+## 原文
 ```cpp
 void send( int * to, int * from, int count)
 {
@@ -18,7 +18,7 @@ void send( int * to, int * from, int count)
 }   
 ```
 
-##样例
+## 样例
 ```cpp
 switch  (n) 
 { 
